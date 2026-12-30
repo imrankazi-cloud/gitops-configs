@@ -18,9 +18,9 @@ commonAnnotations:
 
 # Centralized image management
 images:
-  - name: imrankazi-cloud/frontend
+  - name: imranawsdevops/frontend
     newTag: v2
-  - name: imrankazi-cloud/backend
+  - name: imranawsdevops/backend
     newTag: latest
   - name: postgres
     newTag: "15"
