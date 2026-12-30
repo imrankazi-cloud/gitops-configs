@@ -28,7 +28,7 @@ spec:
       serviceAccountName: default
       containers:
         - name: backend
-          image: imrankazi-cloud/backend # Tag managed by kustomization.yaml
+          image: imranawsdevops/backend # Tag managed by kustomization.yaml
           ports:
             - containerPort: 8080
           env:
